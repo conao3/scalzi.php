@@ -6,6 +6,12 @@ A clean, lightweight two-column WordPress theme designed for readability and sim
 
 Scalzi is a responsive WordPress theme featuring a light color scheme, custom shortcodes, and modern styling. Built with simplicity in mind, it provides an elegant foundation for blogs and personal websites.
 
+## Screenshot
+
+The home page, shown with sample data:
+
+<img src="images/home.png" width="837" alt="Scalzi home page listing three sample posts">
+
 ## Features
 
 - Two-column responsive layout
