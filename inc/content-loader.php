@@ -54,7 +54,6 @@ function scalzi_get_query_template( $type, $templates = array() ) {
 	$templates = apply_filters( "{$type}_template_hierarchy", $templates );
     
 	$template = locate_template( $templates );
-    echo implode(', ', $templates) . '<br />' . $template . '<br />';
 	return apply_filters( "{$type}_template", $template, $type, $templates );
 }
 
