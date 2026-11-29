@@ -1,14 +1,14 @@
-<p align="center"><img src="docs/assets/banner.png" alt="Scalzi: A simple two-column WordPress theme for blogs and personal sites" width="880"></p>
-<p align="center"><strong>A simple two-column WordPress theme for blogs and personal sites</strong></p>
+<p align="center"><img src="docs/assets/banner.png" alt="Scalzi: A simple single-column WordPress theme for blogs and personal sites" width="880"></p>
+<p align="center"><strong>A simple single-column WordPress theme for blogs and personal sites</strong></p>
 <p align="center"><a href="https://github.com/conao3/scalzi.php/stargazers"><img src="https://img.shields.io/github/stars/conao3/scalzi.php?style=flat" alt="GitHub stars"></a></p>
 <p align="center"><a href="#overview">Overview</a> | <a href="#features">Features</a> | <a href="#installation">Installation</a> | <a href="#license">License</a></p>
 <h1>Scalzi</h1>
 
-A clean, lightweight two-column WordPress theme designed for readability and simplicity.
+A lightweight single-column WordPress theme for blogs and personal websites.
 
 ## Overview
 
-Scalzi is a responsive WordPress theme featuring a light color scheme, custom shortcodes, and modern styling. Built with simplicity in mind, it provides an elegant foundation for blogs and personal websites.
+Scalzi shows the header, the posts, and the widget area in one column, with the browser's default fonts and colors on a light gray background. It's a small base for your own styling.
 
 ## Screenshot
 
@@ -18,15 +18,11 @@ The home page, shown with sample data:
 
 ## Features
 
-- Two-column responsive layout
-- Light, minimal design aesthetic
-- Custom shortcodes for enhanced content formatting
-- Lightbox integration for images (FancyBox)
-- Widget-ready sidebar
-- Translation-ready with language file support
-- Custom background support
-- Post formats and sticky post support
-- Threaded comments
+- Single-column layout with a widget area below the posts
+- Shortcodes for columns, message boxes, and drop caps. They output HTML with class names, and the theme has no styles for those classes
+- FancyBox scripts for image links, without the FancyBox stylesheet
+- Sticky post support
+- Threaded comments on posts
 
 ## Requirements
 
@@ -59,6 +55,8 @@ The build system includes:
 - CSS autoprefixing and minification
 - JavaScript bundling with Webpack
 - Live reload via BrowserSync
+
+Gulp writes to `build/`. The theme loads its styles and scripts from `style.css`, `css/`, and `js/`, so the files in `build/` don't change how the theme looks.
 
 ## Project Structure
 
