@@ -7,11 +7,7 @@
 ?>
 	<div id="secondary" class="widget-area" role="complementary">
 		<?php do_action( 'before_sidebar' ); ?>
-		<?php if ( ! dynamic_sidebar( 'sidebar-1' ) ) : ?>
-
-			<aside id="search" class="widget widget_search">
-				<?php get_search_form(); ?>
-			</aside>
+		<?php if ( ! dynamic_sidebar( 'category_widget' ) ) : ?>
 
 			<aside id="archives" class="widget">
 				<h1 class="widget-title"><?php _e( 'Archives', 'Monaco' ); ?></h1>
