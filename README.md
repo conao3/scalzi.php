@@ -19,8 +19,8 @@ The home page, shown with sample data:
 ## Features
 
 - Single-column layout with a widget area below the posts
-- Shortcodes for columns, message boxes, and drop caps. They output HTML with class names, and the theme has no styles for those classes
-- FancyBox scripts for image links, without the FancyBox stylesheet
+- Shortcodes for columns, message boxes, and drop caps. They output plain HTML with class names that you style in your own CSS
+- FancyBox scripts that open image links over the page. Add your own FancyBox stylesheet for the overlay
 - Sticky post support
 - Threaded comments on posts
 
@@ -56,7 +56,7 @@ The build system includes:
 - JavaScript bundling with Webpack
 - Live reload via BrowserSync
 
-Gulp writes to `build/`. The theme loads its styles and scripts from `style.css`, `css/`, and `js/`, so the files in `build/` don't change how the theme looks.
+Gulp writes to `build/`. The theme loads its styles and scripts from `style.css`, `css/`, and `js/`.
 
 ## Project Structure
 
