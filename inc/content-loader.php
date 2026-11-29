@@ -286,6 +286,3 @@ function scalzi_get_attachment_template() {
 
 	return scalzi_get_query_template( 'attachment', $templates );
 }
-
-
-?>

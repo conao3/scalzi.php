@@ -45,12 +45,6 @@ function scalzi_widgets_init() {
 
 add_action('widgets_init', 'scalzi_widgets_init');
 
-function scalzi_theme_add_editor_styles() {
-    add_editor_style(get_template_directory_uri() . "/css/editor-style.css");
-}
-add_action('admin_init', 'scalzi_theme_add_editor_styles');
-
-
 function load_library() {
     $home = get_template_directory();
     
@@ -78,7 +72,6 @@ load_library();
 function scalzi_add_lightbox() {
     wp_enqueue_script( 'fancybox', get_template_directory_uri() . '/js/jquery.fancybox.pack.js', array( 'jquery' ), false, true );
     wp_enqueue_script( 'lightbox', get_template_directory_uri() . '/js/lightbox.js', array( 'fancybox' ), false, true );
-    wp_enqueue_style( 'lightbox-style', get_template_directory_uri() . '/css/jquery.fancybox.css' );
 }
 add_action( 'wp_enqueue_scripts', 'scalzi_add_lightbox' );
 
@@ -94,7 +87,3 @@ function scalzi_pagination() {
         'total' => $wp_query->max_num_pages
     ) );
 }
-?>
-
-
-
