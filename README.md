@@ -1,8 +1,8 @@
-<p align="center"><img src="docs/assets/banner.png" alt="Scalzi: A simple single-column WordPress theme for blogs and personal sites" width="880"></p>
+<p align="center"><img src="docs/assets/banner.png" alt="scalzi.php: A simple single-column WordPress theme for blogs and personal sites" width="880"></p>
 <p align="center"><strong>A simple single-column WordPress theme for blogs and personal sites</strong></p>
 <p align="center"><a href="https://github.com/conao3/scalzi.php/stargazers"><img src="https://img.shields.io/github/stars/conao3/scalzi.php?style=flat" alt="GitHub stars"></a></p>
 <p align="center"><a href="#overview">Overview</a> | <a href="#features">Features</a> | <a href="#installation">Installation</a> | <a href="#license">License</a></p>
-<h1>Scalzi</h1>
+<h1>scalzi.php</h1>
 
 A lightweight single-column WordPress theme for blogs and personal websites.
 
